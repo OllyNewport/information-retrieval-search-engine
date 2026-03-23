@@ -1,0 +1,18 @@
+QUERY: hi
+==========================================================================================
+
+1. SCORE=0.0964
+   URL: 0MZY0HwYaUpkumBDFz218YIceiaxZa8H.html
+   TITLE: Lego Star Wars: The Complete Saga at Nintendo :: Games
+   SNIPPET: Skip to Lego Star Wars: The Complete Saga section Skip to main content Lego Star Wars: The Complete Saga at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Le...
+
+2. SCORE=0.0646
+   URL: Fe0_TFVoa6RbkoZq_GoIDaRTgOzVAOID.html
+   TITLE: Wii Music at Nintendo :: Games
+   SNIPPET: Skip to Wii Music section Skip to main content Wii Music at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Wii Music Wii Music Game Profile Take me to the of...
+
+3. SCORE=0.0618
+   URL: uIVLzA84g6cFdaaWgRdSZRDOKJ5ia5CS.html
+   TITLE: Bee Movie Game at Nintendo :: Games
+   SNIPPET: Skip to Bee Movie Game section Skip to main content Bee Movie Game at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Bee Movie Game Game Profile Take me to t...
+

@@ -1,0 +1,53 @@
+QUERY: 5
+==========================================================================================
+
+1. SCORE=0.2280
+   URL: 2xEnuS8nsGSHJrGBqRHIYrtZe79ncfnb.html
+   TITLE: Brain Quest: Grades 5 & 6 at Nintendo :: Games
+   SNIPPET: Skip to Brain Quest: Grades 5 & 6 section Skip to main content Brain Quest: Grades 5 & 6 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Brain Quest: Grade...
+
+2. SCORE=0.1730
+   URL: RE6afPkfbO-eQ4c1oLt70vFFkHoBXM70.html
+   TITLE: Fab 5 Soccer at Nintendo :: Games
+   SNIPPET: Skip to Fab 5 Soccer section Skip to main content Fab 5 Soccer at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Fab 5 Soccer Fab 5 Soccer Game Profile Syste...
+
+3. SCORE=0.1377
+   URL: QD_BaYLBivPYHomDAZRMioL1_zL8rXpW.html
+   TITLE: Strong Bad Episode 5: 8-Bit Is Enough at Nintendo :: Games
+   SNIPPET: Skip to Strong Bad Episode 5: 8-Bit Is Enough section Skip to main content Strong Bad Episode 5: 8-Bit Is Enough at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com ...
+
+4. SCORE=0.1287
+   URL: j0vT6OuTbX7bHQCWxFmW-JloxcXbsUBP.html
+   TITLE: Animates at Nintendo :: Games
+   SNIPPET: Skip to Animates section Skip to main content Animates at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Animates Animates Game Profile Buy Now Buy online fr...
+
+5. SCORE=0.1136
+   URL: QVPXfJljgs6DsT65PZR0P-MLOF8KcUYT.html
+   TITLE: Ten Pin Alley 2 at Nintendo :: Games
+   SNIPPET: Skip to Ten Pin Alley 2 section Skip to main content Ten Pin Alley 2 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Ten Pin Alley 2 Ten Pin Alley 2 Game P...
+
+6. SCORE=0.1077
+   URL: c8YVpUerJeCJV1-RSN0u30JkC-e6_80S.html
+   TITLE: Cocoto Fishing Master at Nintendo :: Games
+   SNIPPET: Skip to Cocoto Fishing Master section Skip to main content Cocoto Fishing Master at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Cocoto Fishing Master Game...
+
+7. SCORE=0.1070
+   URL: TtHXO5upkEfUylKcI1LaP1xXQvPMeum1.html
+   TITLE: Barbie Fashion Show: An Eye for Style at Nintendo :: Games
+   SNIPPET: Skip to Barbie Fashion Show: An Eye for Style section Skip to main content Barbie Fashion Show: An Eye for Style at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com ...
+
+8. SCORE=0.1051
+   URL: 8XaKhox0D1y_8oVSu_VJLLVFm5Vf2QXS.html
+   TITLE: Cocoto Kart Racer at Nintendo :: Games
+   SNIPPET: Skip to Cocoto Kart Racer section Skip to main content Cocoto Kart Racer at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Cocoto Kart Racer Cocoto Kart Race...
+
+9. SCORE=0.1003
+   URL: rtpH3CU4bN5AV_JeU6uQPyR060zHZhAX.html
+   TITLE: Madden NFL 09 All-Play at Nintendo :: Games
+   SNIPPET: Skip to Madden NFL 09 All-Play section Skip to main content Madden NFL 09 All-Play at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Madden NFL 09 All-Play G...
+
+10. SCORE=0.0972
+   URL: 32IbZ22KJ9RJNPO_lm7IDcy4NjgPICYg.html
+   TITLE: Brain Voyage at Nintendo :: Games
+   SNIPPET: Skip to Brain Voyage section Skip to main content Brain Voyage at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games Brain Voyage Game Profile...
+

@@ -1,0 +1,53 @@
+QUERY: star
+==========================================================================================
+
+1. SCORE=0.2812
+   URL: fVZ2thF0xphuHzc8ZB3SqwR4-XU7F9U3.html
+   TITLE: Imagine Ballet Star at Nintendo :: Games
+   SNIPPET: Skip to Imagine Ballet Star section Skip to main content Imagine Ballet Star at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Imagine Ballet Star Imagine Ba...
+
+2. SCORE=0.2626
+   URL: 3mWe6FmBFiwC2N9XRmPkYAEOuy4eSZbs.html
+   TITLE: Imagine Movie Star at Nintendo :: Games
+   SNIPPET: Skip to Imagine Movie Star section Skip to main content Imagine Movie Star at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Imagine Movie Star Imagine Movie...
+
+3. SCORE=0.2545
+   URL: 8PL3TtzRwL4FYIn_1CHDuFE9crCf2X_A.html
+   TITLE: LEGO Star Wars: The Complete Saga at Nintendo :: Games
+   SNIPPET: Skip to LEGO Star Wars: The Complete Saga section Skip to main content LEGO Star Wars: The Complete Saga at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games LE...
+
+4. SCORE=0.2493
+   URL: Ep-h7hTrTJWj2G6C2JmbjtGiMkGVlS1F.html
+   TITLE: Imagine: Rock Star at Nintendo :: Games
+   SNIPPET: Skip to Imagine: Rock Star section Skip to main content Imagine: Rock Star at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Imagine: Rock Star Imagine: Rock...
+
+5. SCORE=0.2080
+   URL: B0oVnuY-cPZa2yxN1TjcRPzoWxT96VH7.html
+   TITLE: Kirby Super Star Ultra at Nintendo :: Games
+   SNIPPET: Skip to Kirby Super Star Ultra section Skip to main content Kirby Super Star Ultra at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Kirby Super Star Ultra K...
+
+6. SCORE=0.2042
+   URL: DFb58cGgI_Nrdq1kLl6fi04xzxnkdZIR.html
+   TITLE: Star Wars The Clone Wars: Jedi Alliance at Nintendo :: Games
+   SNIPPET: Skip to Star Wars The Clone Wars: Jedi Alliance section Skip to main content Star Wars The Clone Wars: Jedi Alliance at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo....
+
+7. SCORE=0.1918
+   URL: oEP0uQm8Lx4vir8Zw3jfJ7GEnnjLlmAJ.html
+   TITLE: Star Fox Command at Nintendo :: Games
+   SNIPPET: Skip to Star Fox Command section Skip to main content Star Fox Command at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games Star Fox Command ...
+
+8. SCORE=0.1874
+   URL: I3TVt2-aMk2CcVs6Wn61xy0Jr4wCbezc.html
+   TITLE: All Star Cheer Squad at Nintendo :: Games
+   SNIPPET: Skip to All Star Cheer Squad section Skip to main content All Star Cheer Squad at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games All Star Cheer Squad All Sta...
+
+9. SCORE=0.1841
+   URL: 0MZY0HwYaUpkumBDFz218YIceiaxZa8H.html
+   TITLE: Lego Star Wars: The Complete Saga at Nintendo :: Games
+   SNIPPET: Skip to Lego Star Wars: The Complete Saga section Skip to main content Lego Star Wars: The Complete Saga at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Le...
+
+10. SCORE=0.1644
+   URL: zMivcGH1GnV6GR3B5F3wx2oxERrMEx8K.html
+   TITLE: All Star Cheer Squad at Nintendo :: Games
+   SNIPPET: Skip to All Star Cheer Squad section Skip to main content All Star Cheer Squad at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games All Star Cheer Squad Game Pr...
+

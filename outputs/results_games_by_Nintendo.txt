@@ -1,0 +1,53 @@
+QUERY: games by Nintendo
+==========================================================================================
+
+1. SCORE=1.9580
+   URL: 1wOT8K_C-ygfKltzHiQjk_H8jeD8Efkd.html
+   TITLE: Mario Strikers Charged at Nintendo :: Games
+   SNIPPET: Skip to Mario Strikers Charged section Skip to main content Mario Strikers Charged at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Mario Strikers Charged G...
+
+2. SCORE=1.9453
+   URL: CtPFuNHwPv6PGNLjbDPNAodeTtJ6uQp6.html
+   TITLE: Wario Land: Shake It! at Nintendo :: Games
+   SNIPPET: Skip to Wario Land: Shake It! section Skip to main content Wario Land: Shake It! at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Wario Land: Shake It! Game...
+
+3. SCORE=1.9356
+   URL: Iug6yh6Wcj3Pemk47wUup2DgNjStdWq-.html
+   TITLE: Pro Evolution Soccer 2008 at Nintendo :: Games
+   SNIPPET: Skip to Pro Evolution Soccer 2008 section Skip to main content Pro Evolution Soccer 2008 at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games...
+
+4. SCORE=1.9090
+   URL: EpHqNlhxZUVs-g-M4ncRYkavD6-2p-PL.html
+   TITLE: Asphalt Urban GT 2 at Nintendo :: Games
+   SNIPPET: Skip to Asphalt Urban GT 2 section Skip to main content Asphalt Urban GT 2 at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games Asphalt Urban...
+
+5. SCORE=1.8466
+   URL: rtpH3CU4bN5AV_JeU6uQPyR060zHZhAX.html
+   TITLE: Madden NFL 09 All-Play at Nintendo :: Games
+   SNIPPET: Skip to Madden NFL 09 All-Play section Skip to main content Madden NFL 09 All-Play at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Madden NFL 09 All-Play G...
+
+6. SCORE=1.8342
+   URL: fhSMolmY7k3SyqFRILZv-Uo6CUy4Arl1.html
+   TITLE: Tony Hawk's Motion at Nintendo :: Games
+   SNIPPET: Skip to Tony Hawk's Motion section Skip to main content Tony Hawk's Motion at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Tony Hawk's Motion Tony Hawk's M...
+
+7. SCORE=1.8151
+   URL: qS09fSVSSa6-ZEoivZW_Bjy2fExESnGV.html
+   TITLE: The BIGS at Nintendo :: Games
+   SNIPPET: Skip to The BIGS section Skip to main content The BIGS at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games The BIGS Game Profile Buy Now Buy online from one of...
+
+8. SCORE=1.7670
+   URL: 0IUBJMpVfyeNM-1S3uOBlgYVuzpN0fPU.html
+   TITLE: Cranium Kabookii at Nintendo :: Games
+   SNIPPET: Skip to Cranium Kabookii section Skip to main content Cranium Kabookii at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Cranium Kabookii Game Profile System...
+
+9. SCORE=1.7651
+   URL: c6e9969e-692f-47e1-b82a-8b765cc42fe5.html
+   TITLE: Mario & Luigi: Partners in Time at Nintendo :: Games
+   SNIPPET: Skip to Mario & Luigi: Partners in Time section Skip to main content Mario & Luigi: Partners in Time at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Ninten...
+
+10. SCORE=1.7627
+   URL: VIeKIsnYAtcCKsMqG3KhLHGRJj7Xu13p.html
+   TITLE: Magnetica at Nintendo :: Games
+   SNIPPET: Skip to Magnetica section Skip to main content Magnetica at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Magnetica Game Profile Take me to the official sit...
+

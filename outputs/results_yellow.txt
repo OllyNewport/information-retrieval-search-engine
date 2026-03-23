@@ -1,0 +1,18 @@
+QUERY: yellow
+==========================================================================================
+
+1. SCORE=0.2803
+   URL: 0baeb1cd-362a-45b5-a406-a3eddea1ff7d.html
+   TITLE: SpongeBob SquarePants: The Yellow Avenger at Nintendo :: Games
+   SNIPPET: Skip to SpongeBob SquarePants: The Yellow Avenger section Skip to main content SpongeBob SquarePants: The Yellow Avenger at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Ninte...
+
+2. SCORE=0.0969
+   URL: 634c263c-2554-4117-9c21-ee00cd721c11.html
+   TITLE: Advance Wars: Dual Strike at Nintendo :: Games
+   SNIPPET: Skip to Advance Wars: Dual Strike section Skip to main content Advance Wars: Dual Strike at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games...
+
+3. SCORE=0.0804
+   URL: 1wOT8K_C-ygfKltzHiQjk_H8jeD8Efkd.html
+   TITLE: Mario Strikers Charged at Nintendo :: Games
+   SNIPPET: Skip to Mario Strikers Charged section Skip to main content Mario Strikers Charged at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Mario Strikers Charged G...
+

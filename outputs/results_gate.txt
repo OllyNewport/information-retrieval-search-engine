@@ -1,0 +1,18 @@
+QUERY: gate
+==========================================================================================
+
+1. SCORE=0.1728
+   URL: cabm3to-63_yX7hC-onIMTsK5DGLMU5e.html
+   TITLE: Gyrostarr at Nintendo :: Games
+   SNIPPET: Skip to Gyrostarr section Skip to main content Gyrostarr at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Gyrostarr Gyrostarr Game Profile System: Wii No. o...
+
+2. SCORE=0.0637
+   URL: CyRXNiuwtxm0AgyMbOyehZ7N5f4JwIPy.html
+   TITLE: Animal Crossing: City Folk at Nintendo :: Games
+   SNIPPET: Skip to Animal Crossing: City Folk section Skip to main content Animal Crossing: City Folk at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Animal Crossing:...
+
+3. SCORE=0.0624
+   URL: CtPFuNHwPv6PGNLjbDPNAodeTtJ6uQp6.html
+   TITLE: Wario Land: Shake It! at Nintendo :: Games
+   SNIPPET: Skip to Wario Land: Shake It! section Skip to main content Wario Land: Shake It! at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Wario Land: Shake It! Game...
+

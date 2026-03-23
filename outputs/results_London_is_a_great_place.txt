@@ -1,0 +1,53 @@
+QUERY: London is a great place
+==========================================================================================
+
+1. SCORE=0.2369
+   URL: 7JQqoEVNufbiQtCdVgCmeHuOZZReAs4x.html
+   TITLE: London Taxi: Rush Hour at Nintendo :: Games
+   SNIPPET: Skip to London Taxi: Rush Hour section Skip to main content London Taxi: Rush Hour at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games London Taxi: Rush Hour G...
+
+2. SCORE=0.1012
+   URL: QCtZIvO5uTAhCDEmg40Sonye6w9BY_lA.html
+   TITLE: The Aly & AJ Adventure at Nintendo :: Games
+   SNIPPET: Skip to The Aly & AJ Adventure section Skip to main content The Aly & AJ Adventure at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games The Aly & AJ Adventure T...
+
+3. SCORE=0.0957
+   URL: fD2p1lAsCtjmk0lxJbaVQnnCD6AqHrUj.html
+   TITLE: Classic British Motor Racing at Nintendo :: Games
+   SNIPPET: Skip to Classic British Motor Racing section Skip to main content Classic British Motor Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Classic Brit...
+
+4. SCORE=0.0716
+   URL: 2226879b-7dec-4170-959c-8edf8f6607eb.html
+   TITLE: Zoo Keeper at Nintendo :: Games
+   SNIPPET: Skip to Zoo Keeper section Skip to main content Zoo Keeper at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Zoo Keeper Zoo Keeper Game Profile System: Ninte...
+
+5. SCORE=0.0715
+   URL: tcUt1hElfiDY0UQhx56Vs3V6AczNNn-x.html
+   TITLE: Hannah Montana: Spotlight World Tour at Nintendo :: Games
+   SNIPPET: Skip to Hannah Montana: Spotlight World Tour section Skip to main content Hannah Montana: Spotlight World Tour at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Ga...
+
+6. SCORE=0.0671
+   URL: PFKIAINh2BA31h97q31UKXvXOPRBXq0H.html
+   TITLE: Igor The Game at Nintendo :: Games
+   SNIPPET: Skip to Igor The Game section Skip to main content Igor The Game at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Igor The Game Game Profile System: Nintend...
+
+7. SCORE=0.0646
+   URL: iTz424b0dLKCQtkoSIHGbETYpBmwqF5i.html
+   TITLE: Boingz at Nintendo :: Games
+   SNIPPET: Skip to Boingz section Skip to main content Boingz at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Boingz Game Profile System: Wii No. of players: 1 player...
+
+8. SCORE=0.0593
+   URL: q-fFF8lQAOK2tpSYNCa8bleNrpxhNY5A.html
+   TITLE: Smart Kid's: Gameclub at Nintendo :: Games
+   SNIPPET: Skip to Smart Kid's: Gameclub section Skip to main content Smart Kid's: Gameclub at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Smart Kid's: Gameclub Smar...
+
+9. SCORE=0.0592
+   URL: JE-nCFP2hyZhuqYvm8vanp63N7iDkoWp.html
+   TITLE: Movie Games at Nintendo :: Games
+   SNIPPET: Skip to Movie Games section Skip to main content Movie Games at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Movie Games Movie Games Game Profile System: W...
+
+10. SCORE=0.0548
+   URL: Z1ldY2NBZ1t7AlcDJdjqnVTlHLlGIU1W.html
+   TITLE: Ultimate Band at Nintendo :: Games
+   SNIPPET: Skip to Ultimate Band section Skip to main content Ultimate Band at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Ultimate Band Ultimate Band Game Profile B...
+

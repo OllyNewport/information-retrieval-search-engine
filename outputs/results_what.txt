@@ -1,0 +1,53 @@
+QUERY: what
+==========================================================================================
+
+1. SCORE=0.0487
+   URL: JH7EfhYY3PJVy5eJpFnjrFZ0uvRELdm_.html
+   TITLE: Princess on Ice at Nintendo :: Games
+   SNIPPET: Skip to Princess on Ice section Skip to main content Princess on Ice at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Princess on Ice Princess on Ice Game P...
+
+2. SCORE=0.0460
+   URL: LjajwngdyBkEIdMI_6uB4VaY1bGBnbOT.html
+   TITLE: My Baby Girl at Nintendo :: Games
+   SNIPPET: Skip to My Baby Girl section Skip to main content My Baby Girl at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My Baby Girl Game Profile System: Nintendo D...
+
+3. SCORE=0.0457
+   URL: fl5GVN0UJ4e41c_CeAdA7dMX9XemXNwK.html
+   TITLE: My Baby Boy at Nintendo :: Games
+   SNIPPET: Skip to My Baby Boy section Skip to main content My Baby Boy at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My Baby Boy Game Profile System: Nintendo DS N...
+
+4. SCORE=0.0430
+   URL: _avN5V1KDCAtN5Sh4Tm4YsuNzaHVTx8w.html
+   TITLE: Final Fantasy Tactics A2: Grimoire of the Rift at Nintendo :: Games
+   SNIPPET: Skip to Final Fantasy Tactics A2: Grimoire of the Rift section Skip to main content Final Fantasy Tactics A2: Grimoire of the Rift at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Locat...
+
+5. SCORE=0.0404
+   URL: _TZt_WsmCs5gPrLs_qr6hwxRlH4yTvgM.html
+   TITLE: Barnyard at Nintendo :: Games
+   SNIPPET: Skip to Barnyard section Skip to main content Barnyard at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Barnyard Barnyard Game Profile Buy Now Buy online fr...
+
+6. SCORE=0.0392
+   URL: ezz7P5M3T8ZY0N8-HcHjeXcXWeqZZSuf.html
+   TITLE: Mortimer Beckett and the Secrets of Spooky Manor at Nintendo :: Games
+   SNIPPET: Skip to Mortimer Beckett and the Secrets of Spooky Manor section Skip to main content Mortimer Beckett and the Secrets of Spooky Manor at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current L...
+
+7. SCORE=0.0379
+   URL: IKxhxs_aiRgTBvb5eMdLmAtqUk6QGKGq.html
+   TITLE: Petz Catz 2 at Nintendo :: Games
+   SNIPPET: Skip to Petz Catz 2 section Skip to main content Petz Catz 2 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Petz Catz 2 Petz Catz 2 Game Profile System: N...
+
+8. SCORE=0.0378
+   URL: 5Yd6XF0g_LEEOxErpG_ciDz9hQNsdjxo.html
+   TITLE: Lovely Lisa at Nintendo :: Games
+   SNIPPET: Skip to Lovely Lisa section Skip to main content Lovely Lisa at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Lovely Lisa Lovely Lisa Game Profile System: N...
+
+9. SCORE=0.0371
+   URL: A4-ffKm88sop3ulaFc4QHRWkA5-WVgTk.html
+   TITLE: Travel Games For Dummies at Nintendo :: Games
+   SNIPPET: Skip to Travel Games For Dummies section Skip to main content Travel Games For Dummies at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Travel Games For Dum...
+
+10. SCORE=0.0371
+   URL: 7JQqoEVNufbiQtCdVgCmeHuOZZReAs4x.html
+   TITLE: London Taxi: Rush Hour at Nintendo :: Games
+   SNIPPET: Skip to London Taxi: Rush Hour section Skip to main content London Taxi: Rush Hour at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games London Taxi: Rush Hour G...
+

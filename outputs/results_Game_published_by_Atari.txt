@@ -1,0 +1,53 @@
+QUERY: Game published by Atari
+==========================================================================================
+
+1. SCORE=0.1075
+   URL: KmU-mkia68BRq9BKj6-zS4F8RgBe5llW.html
+   TITLE: High School Musical: Makin' the Cut at Nintendo :: Games
+   SNIPPET: Skip to High School Musical: Makin' the Cut section Skip to main content High School Musical: Makin' the Cut at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Game...
+
+2. SCORE=0.0890
+   URL: K21_Qoywe-u-YcDcXiFwyjESHgpfzsF2.html
+   TITLE: My Horse and Me at Nintendo :: Games
+   SNIPPET: Skip to My Horse and Me section Skip to main content My Horse and Me at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My Horse and Me Game Profile Take me t...
+
+3. SCORE=0.0769
+   URL: VVMGgxkGaMdPiP4IvDXuqPEraTz-IYid.html
+   TITLE: Backyard Football at Nintendo :: Games
+   SNIPPET: Skip to Backyard Football section Skip to main content Backyard Football at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Backyard Football Backyard Footbal...
+
+4. SCORE=0.0703
+   URL: -BGdx9Ikq68zptOBRRWtWe8KElAZ6J3E.html
+   TITLE: Backyard Football '09 at Nintendo :: Games
+   SNIPPET: Skip to Backyard Football '09 section Skip to main content Backyard Football '09 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Backyard Football '09 Back...
+
+5. SCORE=0.0700
+   URL: KEQ7SbHSb08HeHqVm2nmGaOBH6B3Mgiq.html
+   TITLE: Jenga at Nintendo :: Games
+   SNIPPET: Skip to Jenga section Skip to main content Jenga at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Jenga Game Profile System: Wii No. of players: up to 4 pla...
+
+6. SCORE=0.0683
+   URL: nVJ0vFgLG_bAVwEYAUd23GSIMhjMaUBi.html
+   TITLE: Jenga at Nintendo :: Games
+   SNIPPET: Skip to Jenga section Skip to main content Jenga at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Jenga Game Profile Take me to the official site System: Ni...
+
+7. SCORE=0.0604
+   URL: T_cLXA7ANlBPhZIWAkI88Slic1btLS3w.html
+   TITLE: Godzilla: Unleashed at Nintendo :: Games
+   SNIPPET: Skip to Godzilla: Unleashed section Skip to main content Godzilla: Unleashed at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Godzilla: Unleashed Game Profi...
+
+8. SCORE=0.0564
+   URL: 04MmMtMP2xnK2hyJllGbpguS2DD3YQxW.html
+   TITLE: My Horse and Me at Nintendo :: Games
+   SNIPPET: Skip to My Horse and Me section Skip to main content My Horse and Me at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My Horse and Me Game Profile Take me t...
+
+9. SCORE=0.0563
+   URL: Yv4_BbTQr_zxsEpAnTu7h_El6k5yYCbp.html
+   TITLE: Arthur and the Invisibles at Nintendo :: Games
+   SNIPPET: Skip to Arthur and the Invisibles section Skip to main content Arthur and the Invisibles at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Arthur and the Inv...
+
+10. SCORE=0.0523
+   URL: miXRN9kS53s1wqZlTHeLYznJcGNKGYoM.html
+   TITLE: Backyard Basketball at Nintendo :: Games
+   SNIPPET: Skip to Backyard Basketball section Skip to main content Backyard Basketball at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Backyard Basketball Backyard B...
+

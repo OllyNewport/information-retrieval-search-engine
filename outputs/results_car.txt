@@ -1,0 +1,53 @@
+QUERY: car
+==========================================================================================
+
+1. SCORE=0.1474
+   URL: W_G-Pg-LkcQTyJrEiidPldFMhymrQjTH.html
+   TITLE: Chrysler Classic Racing at Nintendo :: Games
+   SNIPPET: Skip to Chrysler Classic Racing section Skip to main content Chrysler Classic Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Chrysler Classic Racin...
+
+2. SCORE=0.1463
+   URL: 3yz2SRYu0ikHtj8AAUMDgmlGsI8cnI-T.html
+   TITLE: Chrylser Classic Racing at Nintendo :: Games
+   SNIPPET: Skip to Chrylser Classic Racing section Skip to main content Chrylser Classic Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Chrylser Classic Racin...
+
+3. SCORE=0.1453
+   URL: o4OxXnez1dlYLGDJRehX5W6nOdewS2zR.html
+   TITLE: Speed Racer: The Videogame at Nintendo :: Games
+   SNIPPET: Skip to Speed Racer: The Videogame section Skip to main content Speed Racer: The Videogame at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Speed Racer: The...
+
+4. SCORE=0.1446
+   URL: YIfp9kteVGY10MlCGYa7o0qUTkyNmwT7.html
+   TITLE: Speed Racer: The Videogame at Nintendo :: Games
+   SNIPPET: Skip to Speed Racer: The Videogame section Skip to main content Speed Racer: The Videogame at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Speed Racer: The...
+
+5. SCORE=0.1263
+   URL: EHMqcjNUGvlku1OPOOHBsL3CkEwu-8ZC.html
+   TITLE: Need for Speed Carbon at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed Carbon section Skip to main content Need for Speed Carbon at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed Carbon Need...
+
+6. SCORE=0.1240
+   URL: VHlIWAgR0SO8l3_yqnWFdP1ERVlkQ0lp.html
+   TITLE: Deep Labyrinth at Nintendo :: Games
+   SNIPPET: Skip to Deep Labyrinth section Skip to main content Deep Labyrinth at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games Deep Labyrinth Deep L...
+
+7. SCORE=0.0979
+   URL: FyamA7YRznHSnB4ggFizOGDaCXXVbGg2.html
+   TITLE: Need for Speed ProStreet at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed ProStreet section Skip to main content Need for Speed ProStreet at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed ProSt...
+
+8. SCORE=0.0969
+   URL: T6XtdBoT4MAnf8iX8NWkQoBr-YvH4QQL.html
+   TITLE: Need for Speed ProStreet at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed ProStreet section Skip to main content Need for Speed ProStreet at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed ProSt...
+
+9. SCORE=0.0928
+   URL: fD2p1lAsCtjmk0lxJbaVQnnCD6AqHrUj.html
+   TITLE: Classic British Motor Racing at Nintendo :: Games
+   SNIPPET: Skip to Classic British Motor Racing section Skip to main content Classic British Motor Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Classic Brit...
+
+10. SCORE=0.0782
+   URL: t-X0D5nXlfAXED2X47SvYDoYJIi9fJ0X.html
+   TITLE: PLÄTTCHEN twist 'n' paint at Nintendo :: Games
+   SNIPPET: Skip to PLÄTTCHEN twist 'n' paint section Skip to main content PLÄTTCHEN twist 'n' paint at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games PLÄTTCHEN twist 'n...
+

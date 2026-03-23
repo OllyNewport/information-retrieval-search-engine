@@ -1,0 +1,53 @@
+QUERY: Pokémon Trozei
+==========================================================================================
+
+1. SCORE=0.4312
+   URL: 3d7zxKVO7fny-El-U2AJBnU-HMxGsRde.html
+   TITLE: Pokémon Trozei at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Trozei section Skip to main content Pokémon Trozei at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games Pokémon Trozei Game P...
+
+2. SCORE=0.3359
+   URL: V0813Zh_mhIXGhrmFekxBPPq4wEXQolA.html
+   TITLE: My Pokémon Ranch at Nintendo :: Games
+   SNIPPET: Skip to My Pokémon Ranch section Skip to main content My Pokémon Ranch at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My Pokémon Ranch Game Profile System...
+
+3. SCORE=0.2913
+   URL: lXtLHZS0Kb_sJy4T9vuBgUfKUibop045.html
+   TITLE: Pokémon Battle Revolution at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Battle Revolution section Skip to main content Pokémon Battle Revolution at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Pokémon Battle Rev...
+
+4. SCORE=0.2748
+   URL: DeOFPgGyWuOlq-1NnmxduPxnfpvowFRd.html
+   TITLE: Pokémon Mystery Dungeon: Explorers of Time at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Mystery Dungeon: Explorers of Time section Skip to main content Pokémon Mystery Dungeon: Explorers of Time at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nin...
+
+5. SCORE=0.2701
+   URL: N5FoVWqOp8qQdAit67ST_Q1e1sI-_YdM.html
+   TITLE: Pokémon Mystery Dungeon: Explorers of Darkness at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Mystery Dungeon: Explorers of Darkness section Skip to main content Pokémon Mystery Dungeon: Explorers of Darkness at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Locat...
+
+6. SCORE=0.2478
+   URL: SjMlWtynl9xhaySOU-stMJxqD07_iPPg.html
+   TITLE: Pokémon Ranger: Shadows of Almia at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Ranger: Shadows of Almia section Skip to main content Pokémon Ranger: Shadows of Almia at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Poké...
+
+7. SCORE=0.2428
+   URL: bv-hNnu-Y9ZplBXXeFn1AtgRMjq3S1o3.html
+   TITLE: Pokémon Ranger at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Ranger section Skip to main content Pokémon Ranger at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Pokémon Ranger Game Profile Take me to t...
+
+8. SCORE=0.2211
+   URL: 056aab9b-60f5-428b-9d79-d979cdeccf81.html
+   TITLE: Pokémon Dash at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Dash section Skip to main content Pokémon Dash at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games Pokémon Dash Game Profile...
+
+9. SCORE=0.2007
+   URL: m-iVHWijRI-Kbd6vIHop4YzzT6R5CYXf.html
+   TITLE: Pokémon Mystery Dungeon: Blue Rescue Team at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Mystery Dungeon: Blue Rescue Team section Skip to main content Pokémon Mystery Dungeon: Blue Rescue Team at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Ninte...
+
+10. SCORE=0.1873
+   URL: Sw8fLPiPMydfaiwZREgJ2N6Q-wwFePWC.html
+   TITLE: Pokémon Diamond at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Diamond section Skip to main content Pokémon Diamond at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Pokémon Diamond Game Profile Take me t...
+

@@ -1,0 +1,53 @@
+QUERY: 1
+==========================================================================================
+
+1. SCORE=0.1152
+   URL: 0qkP2OHEu8N7rJV3VEfty4uX-5HUoOIb.html
+   TITLE: 1 vs. 100 at Nintendo :: Games
+   SNIPPET: Skip to 1 vs. 100 section Skip to main content 1 vs. 100 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games 1 vs. 100 1 vs. 100 Game Profile Buy Now Buy onlin...
+
+2. SCORE=0.0752
+   URL: VZ4g8A32qTQnpi6lQ5_qaWeVDp6kQU44.html
+   TITLE: Mega Man 9 at Nintendo :: Games
+   SNIPPET: Skip to Mega Man 9 section Skip to main content Mega Man 9 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Mega Man 9 Game Profile System: Wii No. of playe...
+
+3. SCORE=0.0743
+   URL: Ep-h7hTrTJWj2G6C2JmbjtGiMkGVlS1F.html
+   TITLE: Imagine: Rock Star at Nintendo :: Games
+   SNIPPET: Skip to Imagine: Rock Star section Skip to main content Imagine: Rock Star at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Imagine: Rock Star Imagine: Rock...
+
+4. SCORE=0.0727
+   URL: z8xVPoKW0X_DRm9NmrujoBA26ygXW5Po.html
+   TITLE: Yu-Gi-Oh! World Championship 2007 at Nintendo :: Games
+   SNIPPET: Skip to Yu-Gi-Oh! World Championship 2007 section Skip to main content Yu-Gi-Oh! World Championship 2007 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Yu...
+
+5. SCORE=0.0698
+   URL: _rj_dwYSvxFwOd5eOgKlQwNFYMTvThTA.html
+   TITLE: Helix at Nintendo :: Games
+   SNIPPET: Skip to Helix section Skip to main content Helix at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Helix Game Profile System: Wii No. of players: 1 player Re...
+
+6. SCORE=0.0688
+   URL: pTzOs1PD7VKm4jNmDxuv5-hf8gWwhUOL.html
+   TITLE: Home Sweet Home at Nintendo :: Games
+   SNIPPET: Skip to Home Sweet Home section Skip to main content Home Sweet Home at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Home Sweet Home Game Profile System: W...
+
+7. SCORE=0.0683
+   URL: qzZL45W22j4e0GI8YNfaP3xoXhnfHXjX.html
+   TITLE: NPPL Championship Paintball 2009 at Nintendo :: Games
+   SNIPPET: Skip to NPPL Championship Paintball 2009 section Skip to main content NPPL Championship Paintball 2009 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games NPPL...
+
+8. SCORE=0.0679
+   URL: pNd7AIPF-OPPX5Z6Z_ieVBC7uvwqYG-q.html
+   TITLE: Space Invaders Get Even at Nintendo :: Games
+   SNIPPET: Skip to Space Invaders Get Even section Skip to main content Space Invaders Get Even at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Space Invaders Get Eve...
+
+9. SCORE=0.0658
+   URL: 8lzHKy9jhqxeh-QbXerNXEddCIPKtQwV.html
+   TITLE: Bruiser and Scratch at Nintendo :: Games
+   SNIPPET: Skip to Bruiser and Scratch section Skip to main content Bruiser and Scratch at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Bruiser and Scratch Game Profi...
+
+10. SCORE=0.0657
+   URL: kdFmaJkIgp48dF_g9Xa5oHSZW_RTbufb.html
+   TITLE: Strong Bad Episode 3: Baddest of the Bands at Nintendo :: Games
+   SNIPPET: Skip to Strong Bad Episode 3: Baddest of the Bands section Skip to main content Strong Bad Episode 3: Baddest of the Bands at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nin...
+

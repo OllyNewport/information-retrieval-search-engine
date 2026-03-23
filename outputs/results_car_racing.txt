@@ -1,0 +1,53 @@
+QUERY: car racing
+==========================================================================================
+
+1. SCORE=0.2221
+   URL: W_G-Pg-LkcQTyJrEiidPldFMhymrQjTH.html
+   TITLE: Chrysler Classic Racing at Nintendo :: Games
+   SNIPPET: Skip to Chrysler Classic Racing section Skip to main content Chrysler Classic Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Chrysler Classic Racin...
+
+2. SCORE=0.2205
+   URL: 3yz2SRYu0ikHtj8AAUMDgmlGsI8cnI-T.html
+   TITLE: Chrylser Classic Racing at Nintendo :: Games
+   SNIPPET: Skip to Chrylser Classic Racing section Skip to main content Chrylser Classic Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Chrylser Classic Racin...
+
+3. SCORE=0.2058
+   URL: o4OxXnez1dlYLGDJRehX5W6nOdewS2zR.html
+   TITLE: Speed Racer: The Videogame at Nintendo :: Games
+   SNIPPET: Skip to Speed Racer: The Videogame section Skip to main content Speed Racer: The Videogame at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Speed Racer: The...
+
+4. SCORE=0.1941
+   URL: YIfp9kteVGY10MlCGYa7o0qUTkyNmwT7.html
+   TITLE: Speed Racer: The Videogame at Nintendo :: Games
+   SNIPPET: Skip to Speed Racer: The Videogame section Skip to main content Speed Racer: The Videogame at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Speed Racer: The...
+
+5. SCORE=0.1931
+   URL: fD2p1lAsCtjmk0lxJbaVQnnCD6AqHrUj.html
+   TITLE: Classic British Motor Racing at Nintendo :: Games
+   SNIPPET: Skip to Classic British Motor Racing section Skip to main content Classic British Motor Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Classic Brit...
+
+6. SCORE=0.1801
+   URL: FyamA7YRznHSnB4ggFizOGDaCXXVbGg2.html
+   TITLE: Need for Speed ProStreet at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed ProStreet section Skip to main content Need for Speed ProStreet at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed ProSt...
+
+7. SCORE=0.1543
+   URL: T6XtdBoT4MAnf8iX8NWkQoBr-YvH4QQL.html
+   TITLE: Need for Speed ProStreet at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed ProStreet section Skip to main content Need for Speed ProStreet at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed ProSt...
+
+8. SCORE=0.1473
+   URL: qsDRcFINeS0tGDwKikgVoSYtTsxzC4jN.html
+   TITLE: SPOGS Racing at Nintendo :: Games
+   SNIPPET: Skip to SPOGS Racing section Skip to main content SPOGS Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games SPOGS Racing Game Profile System: Wii No. of...
+
+9. SCORE=0.1342
+   URL: EHMqcjNUGvlku1OPOOHBsL3CkEwu-8ZC.html
+   TITLE: Need for Speed Carbon at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed Carbon section Skip to main content Need for Speed Carbon at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed Carbon Need...
+
+10. SCORE=0.1285
+   URL: JS1APxiM28NTsDf7ccutrzm2xmobq1SV.html
+   TITLE: NASCAR Kart Racing at Nintendo :: Games
+   SNIPPET: Skip to NASCAR Kart Racing section Skip to main content NASCAR Kart Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games NASCAR Kart Racing Game Profile ...
+

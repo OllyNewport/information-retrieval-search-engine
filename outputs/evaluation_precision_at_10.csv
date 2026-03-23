@@ -1,0 +1,92 @@
+config,engine,query,precision@10,mrr@10,first_rel_rank,relevant_identifiers_count
+baseline,tfidf,Pokémon Trozei,0.100,1.000,1,1
+baseline,tfidf,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+baseline,tfidf,Arcade type games,0.400,0.250,4,13
+baseline,tfidf,London Taxi: Rush Hour,0.100,1.000,1,1
+baseline,tfidf,Game published by Atari,0.900,0.500,2,16
+baseline,tfidf,The Sims 2 Apartment Pets,0.100,1.000,1,1
+baseline,tfidf,MEAN,0.283,0.792,,
+boost_only,tfidf,Pokémon Trozei,0.100,1.000,1,1
+boost_only,tfidf,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+boost_only,tfidf,Arcade type games,0.400,0.250,4,13
+boost_only,tfidf,London Taxi: Rush Hour,0.100,1.000,1,1
+boost_only,tfidf,Game published by Atari,0.900,0.500,2,16
+boost_only,tfidf,The Sims 2 Apartment Pets,0.100,1.000,1,1
+boost_only,tfidf,MEAN,0.283,0.792,,
+stopwords,tfidf,Pokémon Trozei,0.100,1.000,1,1
+stopwords,tfidf,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+stopwords,tfidf,Arcade type games,0.400,0.250,4,13
+stopwords,tfidf,London Taxi: Rush Hour,0.100,1.000,1,1
+stopwords,tfidf,Game published by Atari,0.900,0.500,2,16
+stopwords,tfidf,The Sims 2 Apartment Pets,0.100,1.000,1,1
+stopwords,tfidf,MEAN,0.283,0.792,,
+stemming,tfidf,Pokémon Trozei,0.100,1.000,1,1
+stemming,tfidf,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+stemming,tfidf,Arcade type games,0.400,0.250,4,13
+stemming,tfidf,London Taxi: Rush Hour,0.100,1.000,1,1
+stemming,tfidf,Game published by Atari,1.000,1.000,1,16
+stemming,tfidf,The Sims 2 Apartment Pets,0.100,1.000,1,1
+stemming,tfidf,MEAN,0.300,0.875,,
+lemmatization,tfidf,Pokémon Trozei,0.100,1.000,1,1
+lemmatization,tfidf,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+lemmatization,tfidf,Arcade type games,0.400,0.250,4,13
+lemmatization,tfidf,London Taxi: Rush Hour,0.100,1.000,1,1
+lemmatization,tfidf,Game published by Atari,0.900,0.500,2,16
+lemmatization,tfidf,The Sims 2 Apartment Pets,0.100,1.000,1,1
+lemmatization,tfidf,MEAN,0.283,0.792,,
+stemming+boost,tfidf,Pokémon Trozei,0.100,1.000,1,1
+stemming+boost,tfidf,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+stemming+boost,tfidf,Arcade type games,0.400,0.250,4,13
+stemming+boost,tfidf,London Taxi: Rush Hour,0.100,1.000,1,1
+stemming+boost,tfidf,Game published by Atari,1.000,1.000,1,16
+stemming+boost,tfidf,The Sims 2 Apartment Pets,0.100,1.000,1,1
+stemming+boost,tfidf,MEAN,0.300,0.875,,
+tfidf_stemming+qe,tfidf,Pokémon Trozei,0.100,1.000,1,1
+tfidf_stemming+qe,tfidf,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+tfidf_stemming+qe,tfidf,Arcade type games,0.000,0.000,0,13
+tfidf_stemming+qe,tfidf,London Taxi: Rush Hour,0.100,1.000,1,1
+tfidf_stemming+qe,tfidf,Game published by Atari,0.000,0.000,0,16
+tfidf_stemming+qe,tfidf,The Sims 2 Apartment Pets,0.100,1.000,1,1
+tfidf_stemming+qe,tfidf,MEAN,0.067,0.667,,
+bm25_baseline,bm25,Pokémon Trozei,0.100,1.000,1,1
+bm25_baseline,bm25,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+bm25_baseline,bm25,Arcade type games,0.300,0.333,3,13
+bm25_baseline,bm25,London Taxi: Rush Hour,0.100,1.000,1,1
+bm25_baseline,bm25,Game published by Atari,0.900,0.500,2,16
+bm25_baseline,bm25,The Sims 2 Apartment Pets,0.100,1.000,1,1
+bm25_baseline,bm25,MEAN,0.267,0.806,,
+bm25_stemming,bm25,Pokémon Trozei,0.100,1.000,1,1
+bm25_stemming,bm25,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+bm25_stemming,bm25,Arcade type games,0.300,0.500,2,13
+bm25_stemming,bm25,London Taxi: Rush Hour,0.100,1.000,1,1
+bm25_stemming,bm25,Game published by Atari,1.000,1.000,1,16
+bm25_stemming,bm25,The Sims 2 Apartment Pets,0.100,1.000,1,1
+bm25_stemming,bm25,MEAN,0.283,0.917,,
+bm25_stemming+boost,bm25,Pokémon Trozei,0.100,1.000,1,1
+bm25_stemming+boost,bm25,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+bm25_stemming+boost,bm25,Arcade type games,0.200,0.500,2,13
+bm25_stemming+boost,bm25,London Taxi: Rush Hour,0.100,1.000,1,1
+bm25_stemming+boost,bm25,Game published by Atari,1.000,1.000,1,16
+bm25_stemming+boost,bm25,The Sims 2 Apartment Pets,0.100,1.000,1,1
+bm25_stemming+boost,bm25,MEAN,0.267,0.917,,
+bm25_stemming+qe,bm25,Pokémon Trozei,0.100,1.000,1,1
+bm25_stemming+qe,bm25,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+bm25_stemming+qe,bm25,Arcade type games,0.000,0.000,0,13
+bm25_stemming+qe,bm25,London Taxi: Rush Hour,0.100,1.000,1,1
+bm25_stemming+qe,bm25,Game published by Atari,0.000,0.000,0,16
+bm25_stemming+qe,bm25,The Sims 2 Apartment Pets,0.100,1.000,1,1
+bm25_stemming+qe,bm25,MEAN,0.067,0.667,,
+tfidf_stemming+ner,tfidf,Pokémon Trozei,0.100,1.000,1,1
+tfidf_stemming+ner,tfidf,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+tfidf_stemming+ner,tfidf,Arcade type games,0.400,0.250,4,13
+tfidf_stemming+ner,tfidf,London Taxi: Rush Hour,0.100,1.000,1,1
+tfidf_stemming+ner,tfidf,Game published by Atari,1.000,1.000,1,16
+tfidf_stemming+ner,tfidf,The Sims 2 Apartment Pets,0.100,1.000,1,1
+tfidf_stemming+ner,tfidf,MEAN,0.300,0.875,,
+bm25_stemming+ner,bm25,Pokémon Trozei,0.100,1.000,1,1
+bm25_stemming+ner,bm25,Tony Hawk’s Downhill Jam,0.100,1.000,1,1
+bm25_stemming+ner,bm25,Arcade type games,0.300,0.500,2,13
+bm25_stemming+ner,bm25,London Taxi: Rush Hour,0.100,1.000,1,1
+bm25_stemming+ner,bm25,Game published by Atari,1.000,1.000,1,16
+bm25_stemming+ner,bm25,The Sims 2 Apartment Pets,0.100,1.000,1,1
+bm25_stemming+ner,bm25,MEAN,0.283,0.917,,

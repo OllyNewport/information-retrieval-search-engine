@@ -1,0 +1,53 @@
+QUERY: racing
+==========================================================================================
+
+1. SCORE=0.2494
+   URL: qsDRcFINeS0tGDwKikgVoSYtTsxzC4jN.html
+   TITLE: SPOGS Racing at Nintendo :: Games
+   SNIPPET: Skip to SPOGS Racing section Skip to main content SPOGS Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games SPOGS Racing Game Profile System: Wii No. of...
+
+2. SCORE=0.2176
+   URL: JS1APxiM28NTsDf7ccutrzm2xmobq1SV.html
+   TITLE: NASCAR Kart Racing at Nintendo :: Games
+   SNIPPET: Skip to NASCAR Kart Racing section Skip to main content NASCAR Kart Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games NASCAR Kart Racing Game Profile ...
+
+3. SCORE=0.2069
+   URL: o5LM6gNi0OtegKVX9r7HNJVt-JyjHbY0.html
+   TITLE: Mini Desktop Racing at Nintendo :: Games
+   SNIPPET: Skip to Mini Desktop Racing section Skip to main content Mini Desktop Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Mini Desktop Racing Mini Deskt...
+
+4. SCORE=0.2002
+   URL: fD2p1lAsCtjmk0lxJbaVQnnCD6AqHrUj.html
+   TITLE: Classic British Motor Racing at Nintendo :: Games
+   SNIPPET: Skip to Classic British Motor Racing section Skip to main content Classic British Motor Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Classic Brit...
+
+5. SCORE=0.1917
+   URL: mZPpQ2zaRTWyPk22QLZ8MvY27A2zjYzy.html
+   TITLE: Ferrari Challenge: Trofeo Pirelli at Nintendo :: Games
+   SNIPPET: Skip to Ferrari Challenge: Trofeo Pirelli section Skip to main content Ferrari Challenge: Trofeo Pirelli at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Fe...
+
+6. SCORE=0.1907
+   URL: nF3t8Y2ArVdLtX7kaKeTHweMZEiyfExA.html
+   TITLE: Ferrari Challenge: Trofeo Pirelli at Nintendo :: Games
+   SNIPPET: Skip to Ferrari Challenge: Trofeo Pirelli section Skip to main content Ferrari Challenge: Trofeo Pirelli at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Fe...
+
+7. SCORE=0.1814
+   URL: QzSGiabOVjK0ycalBerVYNYpqtclMUn2.html
+   TITLE: Ford Racing Off Road at Nintendo :: Games
+   SNIPPET: Skip to Ford Racing Off Road section Skip to main content Ford Racing Off Road at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Ford Racing Off Road Ford Ra...
+
+8. SCORE=0.1747
+   URL: W_G-Pg-LkcQTyJrEiidPldFMhymrQjTH.html
+   TITLE: Chrysler Classic Racing at Nintendo :: Games
+   SNIPPET: Skip to Chrysler Classic Racing section Skip to main content Chrysler Classic Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Chrysler Classic Racin...
+
+9. SCORE=0.1734
+   URL: 3yz2SRYu0ikHtj8AAUMDgmlGsI8cnI-T.html
+   TITLE: Chrylser Classic Racing at Nintendo :: Games
+   SNIPPET: Skip to Chrylser Classic Racing section Skip to main content Chrylser Classic Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Chrylser Classic Racin...
+
+10. SCORE=0.1711
+   URL: FyamA7YRznHSnB4ggFizOGDaCXXVbGg2.html
+   TITLE: Need for Speed ProStreet at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed ProStreet section Skip to main content Need for Speed ProStreet at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed ProSt...
+

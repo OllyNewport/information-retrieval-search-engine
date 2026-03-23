@@ -1,0 +1,18 @@
+QUERY: hello
+==========================================================================================
+
+1. SCORE=10.4088
+   URL: lkOzc3wzBR2CnsNX6nbB53MDqAqxcXDU.html
+   TITLE: Hello Kitty Big City Dreams at Nintendo :: Games
+   SNIPPET: Skip to Hello Kitty Big City Dreams section Skip to main content Hello Kitty Big City Dreams at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Hello Kitty Bi...
+
+2. SCORE=5.8254
+   URL: IKxhxs_aiRgTBvb5eMdLmAtqUk6QGKGq.html
+   TITLE: Petz Catz 2 at Nintendo :: Games
+   SNIPPET: Skip to Petz Catz 2 section Skip to main content Petz Catz 2 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Petz Catz 2 Petz Catz 2 Game Profile System: N...
+
+3. SCORE=5.8034
+   URL: UuqDunMGyAdTrIb6_7IQRAPdkTUqy3Wi.html
+   TITLE: Petz Catz 2 at Nintendo :: Games
+   SNIPPET: Skip to Petz Catz 2 section Skip to main content Petz Catz 2 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Petz Catz 2 Petz Catz 2 Game Profile System: W...
+

@@ -1,0 +1,53 @@
+QUERY: close
+==========================================================================================
+
+1. SCORE=0.0953
+   URL: kFq65f5EN_tSnr25WfQ5CCiKWh1eftVL.html
+   TITLE: Petz Wild Animals Dolphinz at Nintendo :: Games
+   SNIPPET: Skip to Petz Wild Animals Dolphinz section Skip to main content Petz Wild Animals Dolphinz at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Petz Wild Animal...
+
+2. SCORE=0.0914
+   URL: f0e97359-7298-4080-a533-8465481d3fa7.html
+   TITLE: Zoo Tycoon DS at Nintendo :: Games
+   SNIPPET: Skip to Zoo Tycoon DS section Skip to main content Zoo Tycoon DS at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Zoo Tycoon DS Zoo Tycoon DS Game Profile S...
+
+3. SCORE=0.0857
+   URL: PoGRcOKavFC2-nUJe1ME60oBw4PEcu2D.html
+   TITLE: Shaun White Snowboarding: Road Trip at Nintendo :: Games
+   SNIPPET: Skip to Shaun White Snowboarding: Road Trip section Skip to main content Shaun White Snowboarding: Road Trip at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Game...
+
+4. SCORE=0.0827
+   URL: CbAvDg1RuMzbmagTizYGOlfWkRKwmcLf.html
+   TITLE: My DoItAll at Nintendo :: Games
+   SNIPPET: Skip to My DoItAll section Skip to main content My DoItAll at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My DoItAll My DoItAll Game Profile System: Ninte...
+
+5. SCORE=0.0820
+   URL: nS7xIFtWZXRjcyOactPqMd-au2WWobFi.html
+   TITLE: Zoo Tycoon 2 DS at Nintendo :: Games
+   SNIPPET: Skip to Zoo Tycoon 2 DS section Skip to main content Zoo Tycoon 2 DS at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Zoo Tycoon 2 DS Game Profile System: N...
+
+6. SCORE=0.0811
+   URL: j0vT6OuTbX7bHQCWxFmW-JloxcXbsUBP.html
+   TITLE: Animates at Nintendo :: Games
+   SNIPPET: Skip to Animates section Skip to main content Animates at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Animates Animates Game Profile Buy Now Buy online fr...
+
+7. SCORE=0.0736
+   URL: 4iqlGAGHbzVis3TLNtQCRcGE65SwwDoG.html
+   TITLE: Shaun White Snowboarding at Nintendo :: Games
+   SNIPPET: Skip to Shaun White Snowboarding section Skip to main content Shaun White Snowboarding at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Shaun White Snowboar...
+
+8. SCORE=0.0726
+   URL: 4g1xoYv-pBuBjGBqCS-nGN1GKR4OLQEc.html
+   TITLE: My Fitness Coach at Nintendo :: Games
+   SNIPPET: Skip to My Fitness Coach section Skip to main content My Fitness Coach at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My Fitness Coach Game Profile Buy No...
+
+9. SCORE=0.0632
+   URL: X7u-i826rOG6BwLF7yJ4XK_JMYMkdo6E.html
+   TITLE: Looney Tunes: Duck Amuck at Nintendo :: Games
+   SNIPPET: Skip to Looney Tunes: Duck Amuck section Skip to main content Looney Tunes: Duck Amuck at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Looney Tunes: Duck A...
+
+10. SCORE=0.0627
+   URL: DKHSzW3PYeScuc_V_55g4GH4cwXaL--V.html
+   TITLE: Fire Emblem: Radiant Dawn at Nintendo :: Games
+   SNIPPET: Skip to Fire Emblem: Radiant Dawn section Skip to main content Fire Emblem: Radiant Dawn at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Fire Emblem: Radia...
+

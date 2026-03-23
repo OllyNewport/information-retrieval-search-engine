@@ -1,0 +1,53 @@
+QUERY: Arcade type games
+==========================================================================================
+
+1. SCORE=0.1348
+   URL: 61_lDZ3XUtAeEZJu_sTHLkzzK4GAeCYL.html
+   TITLE: Maboshi's Arcade at Nintendo :: Games
+   SNIPPET: Skip to Maboshi's Arcade section Skip to main content Maboshi's Arcade at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Maboshi's Arcade Game Profile System...
+
+2. SCORE=0.1058
+   URL: qsDRcFINeS0tGDwKikgVoSYtTsxzC4jN.html
+   TITLE: SPOGS Racing at Nintendo :: Games
+   SNIPPET: Skip to SPOGS Racing section Skip to main content SPOGS Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games SPOGS Racing Game Profile System: Wii No. of...
+
+3. SCORE=0.0898
+   URL: 03QLNl5ccar1EDDFhyAagam-vXssVlUJ.html
+   TITLE: Big Bang Mini at Nintendo :: Games
+   SNIPPET: Skip to Big Bang Mini section Skip to main content Big Bang Mini at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Big Bang Mini Game Profile Take me to the ...
+
+4. SCORE=0.0850
+   URL: a97HBncj-iwcxrqdDWGL-Z0NtTXPmOCA.html
+   TITLE: Bangai-O-Spirits at Nintendo :: Games
+   SNIPPET: Skip to Bangai-O-Spirits section Skip to main content Bangai-O-Spirits at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Bangai-O-Spirits Game Profile Buy No...
+
+5. SCORE=0.0839
+   URL: cabm3to-63_yX7hC-onIMTsK5DGLMU5e.html
+   TITLE: Gyrostarr at Nintendo :: Games
+   SNIPPET: Skip to Gyrostarr section Skip to main content Gyrostarr at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Gyrostarr Gyrostarr Game Profile System: Wii No. o...
+
+6. SCORE=0.0812
+   URL: nm2i3UYXa1qdym4W5P3TQ3AW8fNeT8lO.html
+   TITLE: Block Breaker Deluxe at Nintendo :: Games
+   SNIPPET: Skip to Block Breaker Deluxe section Skip to main content Block Breaker Deluxe at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Block Breaker Deluxe Game Pr...
+
+7. SCORE=0.0763
+   URL: GeHc60SCoy5dbh7tjqT_0Jua2-yJXacR.html
+   TITLE: Arkanoid DS at Nintendo :: Games
+   SNIPPET: Skip to Arkanoid DS section Skip to main content Arkanoid DS at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Arkanoid DS Arkanoid DS Game Profile Buy Now B...
+
+8. SCORE=0.0734
+   URL: 0UVgyfJ_Z8Hfpeixo0g7XNHVs-gihM83.html
+   TITLE: Puzzle Quest: Challenge of the Warlords at Nintendo :: Games
+   SNIPPET: Skip to Puzzle Quest: Challenge of the Warlords section Skip to main content Puzzle Quest: Challenge of the Warlords at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo....
+
+9. SCORE=0.0729
+   URL: 2226879b-7dec-4170-959c-8edf8f6607eb.html
+   TITLE: Zoo Keeper at Nintendo :: Games
+   SNIPPET: Skip to Zoo Keeper section Skip to main content Zoo Keeper at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Zoo Keeper Zoo Keeper Game Profile System: Ninte...
+
+10. SCORE=0.0727
+   URL: SjMlWtynl9xhaySOU-stMJxqD07_iPPg.html
+   TITLE: Pokémon Ranger: Shadows of Almia at Nintendo :: Games
+   SNIPPET: Skip to Pokémon Ranger: Shadows of Almia section Skip to main content Pokémon Ranger: Shadows of Almia at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Poké...
+

@@ -1,0 +1,13 @@
+QUERY: yo
+==========================================================================================
+
+1. SCORE=0.1496
+   URL: vBPW4sCOgEYpOQloSa-lNHW7VVgf_cBl.html
+   TITLE: Ultimate I SPY at Nintendo :: Games
+   SNIPPET: Skip to Ultimate I SPY section Skip to main content Ultimate I SPY at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Ultimate I SPY Ultimate I SPY Game Profi...
+
+2. SCORE=0.0563
+   URL: qKVjbsSkXfSizYSSnqI-YLKjziapaYEm.html
+   TITLE: Boogie at Nintendo :: Games
+   SNIPPET: Skip to Boogie section Skip to main content Boogie at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Boogie Game Profile System: Wii No. of players: 2 player...
+

@@ -1,0 +1,53 @@
+QUERY: wars
+==========================================================================================
+
+1. SCORE=0.3517
+   URL: 8PL3TtzRwL4FYIn_1CHDuFE9crCf2X_A.html
+   TITLE: LEGO Star Wars: The Complete Saga at Nintendo :: Games
+   SNIPPET: Skip to LEGO Star Wars: The Complete Saga section Skip to main content LEGO Star Wars: The Complete Saga at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games LE...
+
+2. SCORE=0.3398
+   URL: DFb58cGgI_Nrdq1kLl6fi04xzxnkdZIR.html
+   TITLE: Star Wars The Clone Wars: Jedi Alliance at Nintendo :: Games
+   SNIPPET: Skip to Star Wars The Clone Wars: Jedi Alliance section Skip to main content Star Wars The Clone Wars: Jedi Alliance at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo....
+
+3. SCORE=0.2759
+   URL: beHqT_3wSx4cZSP_SCvpJfEN088kDs9V.html
+   TITLE: Geometry Wars: Galaxies at Nintendo :: Games
+   SNIPPET: Skip to Geometry Wars: Galaxies section Skip to main content Geometry Wars: Galaxies at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Geometry Wars: Galaxie...
+
+4. SCORE=0.2688
+   URL: g5Od6rgVf33pXJCJaPq2qu3aK9TOVblK.html
+   TITLE: Geometry Wars: Galaxies at Nintendo :: Games
+   SNIPPET: Skip to Geometry Wars: Galaxies section Skip to main content Geometry Wars: Galaxies at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games Geo...
+
+5. SCORE=0.2545
+   URL: 0MZY0HwYaUpkumBDFz218YIceiaxZa8H.html
+   TITLE: Lego Star Wars: The Complete Saga at Nintendo :: Games
+   SNIPPET: Skip to Lego Star Wars: The Complete Saga section Skip to main content Lego Star Wars: The Complete Saga at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Le...
+
+6. SCORE=0.1811
+   URL: nLeg9iJkPgq3fWBcqtpDNWUJ4IvmaQBY.html
+   TITLE: Advance Wars: Days of Ruin at Nintendo :: Games
+   SNIPPET: Skip to Advance Wars: Days of Ruin section Skip to main content Advance Wars: Days of Ruin at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Gam...
+
+7. SCORE=0.1806
+   URL: dkWJ3TfHjOPxSF1x5DSVCF6kiW_sfp4T.html
+   TITLE: Mushroom Men: The Spore Wars at Nintendo :: Games
+   SNIPPET: Skip to Mushroom Men: The Spore Wars section Skip to main content Mushroom Men: The Spore Wars at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Mushroom Men...
+
+8. SCORE=0.1511
+   URL: 634c263c-2554-4117-9c21-ee00cd721c11.html
+   TITLE: Advance Wars: Dual Strike at Nintendo :: Games
+   SNIPPET: Skip to Advance Wars: Dual Strike section Skip to main content Advance Wars: Dual Strike at Nintendo :: Games Home Wii Nintendo DS Games Product Registration Support My Nintendo What are you looking for? Current Location: Nintendo.com Games...
+
+9. SCORE=0.1309
+   URL: V90GA8F7BJIcFuvekZrrdAKy_ftyZkCa.html
+   TITLE: Mushroom Men: Rise of the Fungi at Nintendo :: Games
+   SNIPPET: Skip to Mushroom Men: Rise of the Fungi section Skip to main content Mushroom Men: Rise of the Fungi at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Mushro...
+
+10. SCORE=0.0755
+   URL: EHMqcjNUGvlku1OPOOHBsL3CkEwu-8ZC.html
+   TITLE: Need for Speed Carbon at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed Carbon section Skip to main content Need for Speed Carbon at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed Carbon Need...
+

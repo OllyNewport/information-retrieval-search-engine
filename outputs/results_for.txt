@@ -1,0 +1,53 @@
+QUERY: for
+==========================================================================================
+
+1. SCORE=0.0917
+   URL: 9kwZt9N-NjXM3E6c3I89MVLQKAtoCtZT.html
+   TITLE: Game Party 2 at Nintendo :: Games
+   SNIPPET: Skip to Game Party 2 section Skip to main content Game Party 2 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Game Party 2 Game Party 2 Game Profile Syste...
+
+2. SCORE=0.0810
+   URL: zxhYMVosG_WcdPMYWy2iMHZ-4R2Hnpc-.html
+   TITLE: Need for Speed: Undercover at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed: Undercover section Skip to main content Need for Speed: Undercover at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed: ...
+
+3. SCORE=0.0777
+   URL: tGSaMKHB17LdEqWxthX9PlPS_0yCy9m0.html
+   TITLE: George of the Jungle and the Search for the Secret Stones at Nintendo :: Games
+   SNIPPET: Skip to George of the Jungle and the Search for the Secret Stones section Skip to main content George of the Jungle and the Search for the Secret Stones at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you look...
+
+4. SCORE=0.0757
+   URL: 79wmhXTplKzq_-sU8CiMXRUzL_Df_SgU.html
+   TITLE: Monkey Mischief at Nintendo :: Games
+   SNIPPET: Skip to Monkey Mischief section Skip to main content Monkey Mischief at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Monkey Mischief Monkey Mischief Game P...
+
+5. SCORE=0.0745
+   URL: A4-ffKm88sop3ulaFc4QHRWkA5-WVgTk.html
+   TITLE: Travel Games For Dummies at Nintendo :: Games
+   SNIPPET: Skip to Travel Games For Dummies section Skip to main content Travel Games For Dummies at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Travel Games For Dum...
+
+6. SCORE=0.0716
+   URL: FyamA7YRznHSnB4ggFizOGDaCXXVbGg2.html
+   TITLE: Need for Speed ProStreet at Nintendo :: Games
+   SNIPPET: Skip to Need for Speed ProStreet section Skip to main content Need for Speed ProStreet at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Need for Speed ProSt...
+
+7. SCORE=0.0648
+   URL: LjajwngdyBkEIdMI_6uB4VaY1bGBnbOT.html
+   TITLE: My Baby Girl at Nintendo :: Games
+   SNIPPET: Skip to My Baby Girl section Skip to main content My Baby Girl at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My Baby Girl Game Profile System: Nintendo D...
+
+8. SCORE=0.0648
+   URL: TtHXO5upkEfUylKcI1LaP1xXQvPMeum1.html
+   TITLE: Barbie Fashion Show: An Eye for Style at Nintendo :: Games
+   SNIPPET: Skip to Barbie Fashion Show: An Eye for Style section Skip to main content Barbie Fashion Show: An Eye for Style at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com ...
+
+9. SCORE=0.0644
+   URL: fl5GVN0UJ4e41c_CeAdA7dMX9XemXNwK.html
+   TITLE: My Baby Boy at Nintendo :: Games
+   SNIPPET: Skip to My Baby Boy section Skip to main content My Baby Boy at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games My Baby Boy Game Profile System: Nintendo DS N...
+
+10. SCORE=0.0632
+   URL: KEQ7SbHSb08HeHqVm2nmGaOBH6B3Mgiq.html
+   TITLE: Jenga at Nintendo :: Games
+   SNIPPET: Skip to Jenga section Skip to main content Jenga at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Jenga Game Profile System: Wii No. of players: up to 4 pla...
+

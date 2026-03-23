@@ -1,0 +1,53 @@
+QUERY: python -u "c:\CS_year2\Info_Retrieval\src\main.py"
+==========================================================================================
+
+1. SCORE=0.1256
+   URL: XFxBZCurPtX3kmTACA2pyNaUz6_7yEUC.html
+   TITLE: Front Mission at Nintendo :: Games
+   SNIPPET: Skip to Front Mission section Skip to main content Front Mission at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Front Mission Front Mission Game Profile S...
+
+2. SCORE=0.0800
+   URL: amoG8eOh4e4Ydz6EGaXAlpuGd4Eutl-K.html
+   TITLE: Nerf N-Strike at Nintendo :: Games
+   SNIPPET: Skip to Nerf N-Strike section Skip to main content Nerf N-Strike at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Nerf N-Strike Game Profile Buy Now Buy onl...
+
+3. SCORE=0.0780
+   URL: qKVjbsSkXfSizYSSnqI-YLKjziapaYEm.html
+   TITLE: Boogie at Nintendo :: Games
+   SNIPPET: Skip to Boogie section Skip to main content Boogie at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Boogie Game Profile System: Wii No. of players: 2 player...
+
+4. SCORE=0.0568
+   URL: mInfXRaQ1iFNH9dyHOoI52CY2NyOl-cE.html
+   TITLE: Battle of Giants: Dinosaurs at Nintendo :: Games
+   SNIPPET: Skip to Battle of Giants: Dinosaurs section Skip to main content Battle of Giants: Dinosaurs at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Battle of Gian...
+
+5. SCORE=0.0515
+   URL: c7UZgibkghc-yeFaKcbS5tnuZSnAp6aI.html
+   TITLE: Pet Pals: Animal Doctor at Nintendo :: Games
+   SNIPPET: Skip to Pet Pals: Animal Doctor section Skip to main content Pet Pals: Animal Doctor at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Pet Pals: Animal Docto...
+
+6. SCORE=0.0496
+   URL: tRHNOyg-0FpoQ_o88nqQX_mb_FY4ilRd.html
+   TITLE: Little League World Series Baseball 2008 at Nintendo :: Games
+   SNIPPET: Skip to Little League World Series Baseball 2008 section Skip to main content Little League World Series Baseball 2008 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintend...
+
+7. SCORE=0.0482
+   URL: gTmbpLap6kZ7LZocfaMAZmkjsKbVGeYT.html
+   TITLE: Little League World Series Baseball 2008 at Nintendo :: Games
+   SNIPPET: Skip to Little League World Series Baseball 2008 section Skip to main content Little League World Series Baseball 2008 at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintend...
+
+8. SCORE=0.0389
+   URL: ykUWGZf5IJ3oWed6zColS0-Ou-BnRSJW.html
+   TITLE: Nancy Drew: The Mystery of the Clue Bender Society at Nintendo :: Games
+   SNIPPET: Skip to Nancy Drew: The Mystery of the Clue Bender Society section Skip to main content Nancy Drew: The Mystery of the Clue Bender Society at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Curre...
+
+9. SCORE=0.0373
+   URL: marhmP0QYsb3NvFCPrYophN9IInEo5wq.html
+   TITLE: GRID at Nintendo :: Games
+   SNIPPET: Skip to GRID section Skip to main content GRID at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games GRID Game Profile System: Nintendo DS No. of players: up to ...
+
+10. SCORE=0.0243
+   URL: Y9QLGBWxkmRRzsQEQtvqGqZ63_CjS_9F.html
+   TITLE: Brain Age: Train Your Brain in Minutes a Day! at Nintendo :: Games
+   SNIPPET: Skip to Brain Age: Train Your Brain in Minutes a Day! section Skip to main content Brain Age: Train Your Brain in Minutes a Day! at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Locatio...
+

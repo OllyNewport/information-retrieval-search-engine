@@ -1,0 +1,23 @@
+QUERY: London
+==========================================================================================
+
+1. SCORE=0.6657
+   URL: 7JQqoEVNufbiQtCdVgCmeHuOZZReAs4x.html
+   TITLE: London Taxi: Rush Hour at Nintendo :: Games
+   SNIPPET: Skip to London Taxi: Rush Hour section Skip to main content London Taxi: Rush Hour at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games London Taxi: Rush Hour G...
+
+2. SCORE=0.4695
+   URL: fD2p1lAsCtjmk0lxJbaVQnnCD6AqHrUj.html
+   TITLE: Classic British Motor Racing at Nintendo :: Games
+   SNIPPET: Skip to Classic British Motor Racing section Skip to main content Classic British Motor Racing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Classic Brit...
+
+3. SCORE=0.4462
+   URL: QCtZIvO5uTAhCDEmg40Sonye6w9BY_lA.html
+   TITLE: The Aly & AJ Adventure at Nintendo :: Games
+   SNIPPET: Skip to The Aly & AJ Adventure section Skip to main content The Aly & AJ Adventure at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games The Aly & AJ Adventure T...
+
+4. SCORE=0.4434
+   URL: tcUt1hElfiDY0UQhx56Vs3V6AczNNn-x.html
+   TITLE: Hannah Montana: Spotlight World Tour at Nintendo :: Games
+   SNIPPET: Skip to Hannah Montana: Spotlight World Tour section Skip to main content Hannah Montana: Spotlight World Tour at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Ga...
+

@@ -1,0 +1,53 @@
+QUERY: find
+==========================================================================================
+
+1. SCORE=0.1201
+   URL: C_i6OGc_suF23WVlUsVgK6kjHHfa0kZo.html
+   TITLE: Cate West: The Vanishing Files at Nintendo :: Games
+   SNIPPET: Skip to Cate West: The Vanishing Files section Skip to main content Cate West: The Vanishing Files at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Cate Wes...
+
+2. SCORE=0.1184
+   URL: uUdmnUuB10Pa2BqpXfkvIqOJ4_vzZIvQ.html
+   TITLE: Lost in Blue: Shipwrecked at Nintendo :: Games
+   SNIPPET: Skip to Lost in Blue: Shipwrecked section Skip to main content Lost in Blue: Shipwrecked at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Lost in Blue: Ship...
+
+3. SCORE=0.1117
+   URL: xzkkibpfIYlXn8MaHow50J1uYGkO7bWh.html
+   TITLE: Shaun the Sheep at Nintendo :: Games
+   SNIPPET: Skip to Shaun the Sheep section Skip to main content Shaun the Sheep at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Shaun the Sheep Game Profile Take me t...
+
+4. SCORE=0.1111
+   URL: OccCCBqHCLF25DSjOdFimw7ZDr6iclk6.html
+   TITLE: Puppy Palace at Nintendo :: Games
+   SNIPPET: Skip to Puppy Palace section Skip to main content Puppy Palace at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Puppy Palace Game Profile System: Nintendo D...
+
+5. SCORE=0.1033
+   URL: QoRo64a6BHoksXCL-HeOTu-ijmxb-pMs.html
+   TITLE: Coraline at Nintendo :: Games
+   SNIPPET: Skip to Coraline section Skip to main content Coraline at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Coraline Coraline Game Profile System: Nintendo DS N...
+
+6. SCORE=0.0946
+   URL: 9hGNcPN0xj8b3KaBxGdIeh09WtqYyYub.html
+   TITLE: Coraline at Nintendo :: Games
+   SNIPPET: Skip to Coraline section Skip to main content Coraline at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Coraline Coraline Game Profile System: Wii No. of pl...
+
+7. SCORE=0.0886
+   URL: eakYbldavxNisj2q9hVP1T1LrSY9udEx.html
+   TITLE: Elebits: The Adventures of Kai and Zero at Nintendo :: Games
+   SNIPPET: Skip to Elebits: The Adventures of Kai and Zero section Skip to main content Elebits: The Adventures of Kai and Zero at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo....
+
+8. SCORE=0.0878
+   URL: Da0xYTXGh_aQewsN2TCvrkBmMHdNkKR_.html
+   TITLE: Fishing Master at Nintendo :: Games
+   SNIPPET: Skip to Fishing Master section Skip to main content Fishing Master at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Fishing Master Fishing Master Game Profi...
+
+9. SCORE=0.0802
+   URL: bf6eff85-6d2e-47f5-aa88-842dd0998eaa.html
+   TITLE: Super Mario 64 DS at Nintendo :: Games
+   SNIPPET: Skip to Super Mario 64 DS section Skip to main content Super Mario 64 DS at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Super Mario 64 DS Game Profile Tak...
+
+10. SCORE=0.0795
+   URL: sS6cUDyHG7hPkX-_3Z6sWngtXAjpEiKW.html
+   TITLE: Sega Bass Fishing at Nintendo :: Games
+   SNIPPET: Skip to Sega Bass Fishing section Skip to main content Sega Bass Fishing at Nintendo :: Games Home Wii Nintendo DS Games Club Nintendo Support What are you looking for? Current Location: Nintendo.com Games Sega Bass Fishing Game Profile Tak...
+
